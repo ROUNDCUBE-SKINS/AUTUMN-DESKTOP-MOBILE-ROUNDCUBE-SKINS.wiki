@@ -1,5 +1,3 @@
-# Welcome to the AUTUMN-DESKTOP-MOBILE-ROUNDCUBE-SKINS wiki!
-
 ***
 
 ## To activate the skin, follow the procedure as below:
